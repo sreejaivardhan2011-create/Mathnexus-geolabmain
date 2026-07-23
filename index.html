@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="description" content="GeoLab - Offline Interactive Mathematics Learning Platform for CBSE Classes 6-10">
+    <meta name="theme-color" content="#6366f1" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="mobile-web-app-capable" content="yes">
+    <title>GeoLab - Mathematics Learning Platform</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <div id="app">
+        <div id="loading-screen">
+            <div class="loading-spinner"></div>
+            <p aria-live="polite">Loading GeoLab...</p>
+        </div>
+        <div id="main-content" class="hidden">
+            <header id="top-bar"></header>
+            <main id="page-container" role="main"></main>
+            <nav id="bottom-nav" role="navigation" aria-label="Main navigation"></nav>
+        </div>
+        <div id="modal-container"></div>
+        <div id="toast-container" role="status" aria-live="polite"></div>
+    </div>
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

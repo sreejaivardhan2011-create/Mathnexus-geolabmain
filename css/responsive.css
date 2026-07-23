@@ -1,0 +1,660 @@
+@media (max-width: 768px) {
+    .grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .grid-2 {
+        grid-template-columns: 1fr;
+    }
+    .hero-title {
+        font-size: var(--font-3xl);
+    }
+    .hero-subtitle {
+        font-size: var(--font-base);
+    }
+    .modal {
+        max-height: 95vh;
+        margin: var(--spacing-sm);
+    }
+    #top-bar {
+        padding: var(--spacing-sm) var(--spacing-md);
+    }
+    .top-bar-logo {
+        font-size: var(--font-lg);
+    }
+    .nav-item {
+        font-size: 10px;
+    }
+    .nav-icon {
+        font-size: var(--font-lg);
+    }
+    #page-container {
+        padding: var(--spacing-sm);
+        padding-bottom: calc(70px + var(--safe-area-bottom));
+    }
+    .lab-canvas {
+        height: 300px;
+    }
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .achievement-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .formula-grid {
+        grid-template-columns: 1fr;
+    }
+    .hero {
+        padding: var(--spacing-2xl) var(--spacing-md);
+    }
+    .hero-title {
+        font-size: var(--font-2xl);
+    }
+    #top-bar {
+        padding: var(--spacing-xs) var(--spacing-md);
+        min-height: 52px;
+    }
+    .top-bar-logo {
+        font-size: var(--font-base);
+    }
+    .btn-back {
+        font-size: var(--font-sm);
+    }
+    .chapter-item {
+        padding: var(--spacing-md);
+    }
+    .chapter-progress {
+        width: 80px;
+    }
+    .section-content {
+        padding: var(--spacing-sm);
+    }
+    .lab-toolbar {
+        gap: var(--spacing-xs);
+    }
+    .lab-toolbar .btn {
+        font-size: var(--font-xs);
+        padding: var(--spacing-xs) var(--spacing-sm);
+        min-height: 40px;
+    }
+    .lab-canvas {
+        height: 280px;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 { font-size: var(--font-2xl); }
+    h2 { font-size: var(--font-xl); }
+    h3 { font-size: var(--font-lg); }
+    
+    .hero {
+        padding: var(--spacing-xl) var(--spacing-md);
+        border-radius: var(--radius-lg);
+    }
+    .hero-title {
+        font-size: var(--font-2xl);
+    }
+    .hero-subtitle {
+        font-size: var(--font-sm);
+    }
+    .class-card {
+        padding: var(--spacing-lg);
+    }
+    .class-number {
+        font-size: var(--font-3xl);
+    }
+    .class-name {
+        font-size: var(--font-base);
+    }
+    .chapter-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-sm);
+    }
+    .chapter-progress {
+        width: 100%;
+        text-align: left;
+    }
+    .chapter-title {
+        font-size: var(--font-base);
+    }
+    .formula-grid {
+        grid-template-columns: 1fr;
+    }
+    .formula-card {
+        padding: var(--spacing-md);
+    }
+    .achievement-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .achievement-card {
+        padding: var(--spacing-md);
+    }
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+    .stat-card {
+        padding: var(--spacing-md);
+    }
+    .stat-value {
+        font-size: var(--font-2xl);
+    }
+    .page {
+        padding: var(--spacing-sm);
+    }
+    .page-title {
+        font-size: var(--font-2xl);
+    }
+    .page-subtitle {
+        font-size: var(--font-sm);
+    }
+    .btn {
+        width: 100%;
+        font-size: var(--font-sm);
+    }
+    .modal-footer {
+        flex-direction: column;
+    }
+    .modal-footer .btn {
+        width: 100%;
+    }
+    .quiz-container {
+        padding: var(--spacing-md);
+    }
+    .quiz-question {
+        font-size: var(--font-base);
+    }
+    .quiz-option {
+        width: 100%;
+        padding: var(--spacing-md);
+        margin-bottom: var(--spacing-sm);
+        text-align: left;
+        min-height: 48px;
+        font-size: var(--font-base);
+    }
+    .quiz-explanation {
+        font-size: var(--font-sm);
+        padding: var(--spacing-sm);
+    }
+    .section-content {
+        font-size: var(--font-sm);
+        line-height: 1.7;
+    }
+    .section-title {
+        font-size: var(--font-lg);
+    }
+    .lab-toolbar {
+        flex-wrap: wrap;
+        gap: var(--spacing-xs);
+    }
+    .lab-toolbar .btn {
+        flex: 1 1 auto;
+        min-width: 60px;
+        font-size: var(--font-xs);
+        padding: var(--spacing-xs) var(--spacing-sm);
+        min-height: 40px;
+    }
+    .lab-canvas {
+        height: 260px;
+    }
+    .settings-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-sm);
+    }
+    .settings-item button {
+        width: 100%;
+    }
+    .theme-selector {
+        width: 100%;
+    }
+    .nav-item {
+        min-height: 48px;
+        min-width: 48px;
+    }
+    .filter-tabs {
+        flex-wrap: wrap;
+        gap: var(--spacing-xs);
+    }
+    .filter-tab {
+        flex: 1 1 auto;
+        min-width: 70px;
+        padding: var(--spacing-xs) var(--spacing-sm);
+        font-size: var(--font-xs);
+    }
+    .search-bar {
+        padding: var(--spacing-sm) var(--spacing-md);
+        font-size: var(--font-sm);
+    }
+    .section-rail {
+        overflow-x: auto;
+        white-space: nowrap;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+    }
+    .section-rail::-webkit-scrollbar {
+        display: none;
+    }
+    .section-rail button {
+        flex-shrink: 0;
+        min-width: 90px;
+        font-size: var(--font-xs);
+    }
+    .card {
+        padding: var(--spacing-md);
+    }
+    .page-header {
+        margin-bottom: var(--spacing-lg);
+    }
+    .formula-expression {
+        font-size: var(--font-xs);
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+    .formula-name {
+        font-size: var(--font-base);
+    }
+}
+
+@media (max-width: 393px) {
+    #page-container {
+        padding: var(--spacing-xs);
+        padding-bottom: calc(64px + var(--safe-area-bottom));
+    }
+    .page {
+        padding: var(--spacing-xs);
+    }
+    .hero {
+        padding: var(--spacing-lg) var(--spacing-sm);
+        margin-bottom: var(--spacing-md);
+    }
+    .hero-title {
+        font-size: var(--font-xl);
+    }
+    .stat-value {
+        font-size: var(--font-xl);
+    }
+    .stat-label {
+        font-size: var(--font-xs);
+    }
+    .class-card {
+        padding: var(--spacing-md);
+    }
+    .class-number {
+        font-size: var(--font-2xl);
+    }
+    .grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--spacing-sm);
+    }
+    .grid-2 {
+        gap: var(--spacing-sm);
+    }
+    .stats-grid {
+        gap: var(--spacing-sm);
+    }
+    .lab-canvas {
+        height: 220px;
+    }
+    .lab-toolbar .btn {
+        min-width: 48px;
+        font-size: 11px;
+        padding: var(--spacing-xs);
+    }
+    .quiz-option {
+        font-size: var(--font-sm);
+        padding: var(--spacing-sm) var(--spacing-md);
+    }
+    .top-bar-logo {
+        font-size: var(--font-sm);
+    }
+    .top-bar-logo span[style*="font-size: 24px"] {
+        font-size: 20px !important;
+    }
+    .nav-item {
+        font-size: 9px;
+    }
+    .nav-icon {
+        font-size: var(--font-base);
+    }
+    .chapter-item {
+        padding: var(--spacing-sm) var(--spacing-md);
+    }
+    .page-title {
+        font-size: var(--font-xl);
+    }
+    .achievement-grid {
+        gap: var(--spacing-sm);
+    }
+}
+
+@media (max-width: 360px) {
+    html {
+        font-size: 14px;
+    }
+    h1 { font-size: var(--font-xl); }
+    h2 { font-size: var(--font-lg); }
+    h3 { font-size: var(--font-base); }
+    .hero-title {
+        font-size: var(--font-xl);
+    }
+    .hero-subtitle {
+        font-size: var(--font-sm);
+    }
+    .grid-3 {
+        grid-template-columns: 1fr 1fr;
+    }
+    .grid-4 {
+        grid-template-columns: 1fr 1fr;
+    }
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    .stat-value {
+        font-size: var(--font-lg);
+    }
+    .achievement-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    .achievement-icon {
+        font-size: var(--font-2xl);
+    }
+    .achievement-name {
+        font-size: var(--font-xs);
+    }
+    #page-container {
+        padding-bottom: calc(60px + var(--safe-area-bottom));
+    }
+    #bottom-nav {
+        padding: var(--spacing-xs) 0;
+    }
+    .nav-item {
+        font-size: 8px;
+        min-height: 44px;
+        min-width: 44px;
+    }
+    .nav-icon {
+        font-size: var(--font-sm);
+        margin-bottom: 2px;
+    }
+    .lab-canvas {
+        height: 200px;
+    }
+    .btn {
+        min-height: 44px;
+    }
+    .theme-toggle-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+    .filter-tab {
+        min-width: 60px;
+        font-size: 11px;
+    }
+    .search-bar {
+        font-size: var(--font-sm);
+    }
+    .formula-card {
+        padding: var(--spacing-sm);
+    }
+    .class-card {
+        padding: var(--spacing-sm) var(--spacing-md);
+    }
+    .card {
+        padding: var(--spacing-sm);
+    }
+    .quiz-container {
+        padding: var(--spacing-sm);
+    }
+    .lab-toolbar {
+        padding: var(--spacing-xs);
+    }
+    .lab-toolbar .btn {
+        min-width: 44px;
+        min-height: 36px;
+        font-size: 10px;
+        padding: 4px 6px;
+    }
+    .modal-header {
+        padding: var(--spacing-sm) var(--spacing-md);
+    }
+    .modal-body {
+        padding: var(--spacing-sm) var(--spacing-md);
+    }
+    .modal-footer {
+        padding: var(--spacing-sm) var(--spacing-md);
+    }
+    .modal-title {
+        font-size: var(--font-base);
+    }
+    .settings-item {
+        padding: var(--spacing-sm) 0;
+    }
+    .settings-label {
+        font-size: var(--font-sm);
+    }
+    .section-content {
+        font-size: var(--font-sm);
+    }
+}
+
+@media (max-width: 320px) {
+    html {
+        font-size: 13px;
+    }
+    .grid-3, .grid-4 {
+        grid-template-columns: 1fr 1fr;
+        gap: 6px;
+    }
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 6px;
+    }
+    .achievement-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 6px;
+    }
+    .hero {
+        padding: var(--spacing-md) var(--spacing-sm);
+    }
+    .hero-title {
+        font-size: var(--font-lg);
+    }
+    .stat-value {
+        font-size: var(--font-base);
+    }
+    .stat-card {
+        padding: var(--spacing-sm);
+    }
+    .class-number {
+        font-size: var(--font-xl);
+    }
+    .class-name {
+        font-size: var(--font-sm);
+    }
+    .nav-item {
+        font-size: 7px;
+        min-height: 40px;
+        min-width: 40px;
+    }
+    .nav-icon {
+        font-size: var(--font-sm);
+    }
+    .lab-canvas {
+        height: 180px;
+    }
+    .btn {
+        font-size: var(--font-xs);
+        min-height: 40px;
+    }
+    .theme-toggle-btn {
+        width: 36px;
+        height: 36px;
+        font-size: 16px;
+    }
+    .filter-tab {
+        min-width: 50px;
+        font-size: 10px;
+        padding: 4px 6px;
+    }
+    .quiz-question {
+        font-size: var(--font-sm);
+    }
+    .quiz-option {
+        font-size: var(--font-sm);
+        padding: var(--spacing-sm);
+        min-height: 40px;
+    }
+    .search-bar {
+        padding: var(--spacing-xs) var(--spacing-sm);
+        font-size: var(--font-xs);
+    }
+    .chapter-title {
+        font-size: var(--font-sm);
+    }
+    .chapter-meta {
+        font-size: 11px;
+    }
+    #bottom-nav {
+        padding: 2px 0;
+    }
+    .top-bar-logo {
+        font-size: var(--font-sm);
+    }
+    .top-bar-logo span[style*="font-size: 24px"] {
+        font-size: 18px !important;
+    }
+}
+
+@media (min-width: 1024px) {
+    #bottom-nav {
+        display: none;
+    }
+    #page-container {
+        padding-bottom: var(--spacing-lg);
+    }
+}
+
+@media (orientation: landscape) and (max-height: 500px) {
+    #top-bar {
+        min-height: 44px;
+        padding: 4px var(--spacing-md);
+    }
+    .top-bar-logo {
+        font-size: var(--font-base);
+    }
+    #page-container {
+        padding: var(--spacing-xs);
+        padding-bottom: 60px;
+    }
+    .page {
+        padding: var(--spacing-xs);
+    }
+    .hero {
+        padding: var(--spacing-md);
+        margin-bottom: var(--spacing-sm);
+    }
+    .hero-title {
+        font-size: var(--font-xl);
+    }
+    .hero-subtitle {
+        display: none;
+    }
+    .stats-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: var(--spacing-sm);
+    }
+    .stat-card {
+        padding: var(--spacing-sm);
+    }
+    .stat-value {
+        font-size: var(--font-lg);
+    }
+    .lab-canvas {
+        height: 180px;
+    }
+    .lab-toolbar {
+        padding: var(--spacing-xs);
+    }
+    .lab-toolbar .btn {
+        min-height: 36px;
+        font-size: 10px;
+    }
+    #bottom-nav {
+        padding: 2px 0;
+    }
+    .nav-item {
+        min-height: 40px;
+    }
+    .modal {
+        max-height: 85vh;
+    }
+}
+
+@media (orientation: landscape) and (max-height: 400px) {
+    .lab-canvas {
+        height: 150px;
+    }
+    .hero {
+        display: none;
+    }
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    #bottom-nav {
+        display: flex;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+@supports (padding: env(safe-area-inset-bottom)) {
+    #bottom-nav {
+        padding-bottom: calc(var(--spacing-sm) + var(--safe-area-bottom));
+    }
+    #page-container {
+        padding-bottom: calc(70px + var(--safe-area-bottom));
+    }
+    #top-bar {
+        padding-top: calc(var(--spacing-sm) + var(--safe-area-top));
+    }
+}
+
+@media (display-mode: standalone), (display-mode: minimal-ui) {
+    #top-bar {
+        padding-top: calc(var(--spacing-sm) + var(--safe-area-top));
+    }
+    #bottom-nav {
+        padding-bottom: calc(var(--spacing-sm) + var(--safe-area-bottom));
+    }
+}
+
+@media (hover: none) and (pointer: coarse) {
+    .card-interactive:hover {
+        transform: none;
+    }
+    .btn:hover {
+        transform: none;
+    }
+    .class-card:hover {
+        transform: none;
+    }
+    .chapter-item:hover {
+        transform: none;
+    }
+    .formula-card:hover {
+        transform: none;
+    }
+}
